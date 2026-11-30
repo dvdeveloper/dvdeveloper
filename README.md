@@ -87,6 +87,22 @@
 
 ---
 
+## 🔓 Open source
+
+<table><tr><td>
+
+### 💳 [django-webpay-plus](https://github.com/dvdeveloper/django-webpay-plus)
+
+🇨🇱 **Webpay Plus (Transbank) para Django.** Cobra con tarjetas en Chile en minutos: maneja todos los retornos de Webpay, confirma una sola vez, guarda los pagos y permite reembolsos.
+
+🇺🇸 **Webpay Plus (Transbank) for Django.** Accept cards in Chile in minutes: handles every Webpay return case, commits exactly once, stores payments and supports refunds.
+
+<a href="https://github.com/dvdeveloper/django-webpay-plus"><img src="https://img.shields.io/badge/Ver%20repo%20·%20View%20repo-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</td></tr></table>
+
+---
+
 ## 📲 Mis apps · My apps
 
 ### Juegos · Games
