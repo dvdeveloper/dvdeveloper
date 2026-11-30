@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://valladares.org"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Diego%20Valladares&fontSize=48&fontColor=ffffff&desc=Apps%20%C2%B7%20Web%20%C2%B7%20Payments%20%C2%B7%20AI%20%26%20Data&descAlignY=72&descSize=18" alt="Diego Valladares — Valladares.Org"></a>
+<a href="https://valladares.org"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Diego%20Valladares&fontSize=48&fontColor=ffffff&desc=Apps%20%C2%B7%20Web%20%C2%B7%20Pagos%20%2F%20Payments%20%C2%B7%20IA%20%2F%20AI&descAlignY=72&descSize=18" alt="Diego Valladares — Valladares.Org"></a>
 
 <a href="https://valladares.org"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=680&lines=T%C3%BA%2C+a+tu+negocio.+Nosotros%2C+a+la+tecnolog%C3%ADa.;You+run+your+business.+We+handle+the+tech.;20%2B+apps+on+the+App+Store+and+Google+Play;Sitios+web+y+tiendas+online+con+Webpay+y+PayPal;iPhone+%C2%B7+iPad+%C2%B7+Mac+%C2%B7+Apple+TV+%C2%B7+Android" alt="Typing SVG"></a>
 
