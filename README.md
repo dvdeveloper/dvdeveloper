@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://valladares.org"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Diego%20Valladares&fontSize=48&fontColor=ffffff&desc=Apps%20%C2%B7%20Web%20%C2%B7%20Pagos%20%2F%20Payments%20%C2%B7%20IA%20%2F%20AI&descAlignY=72&descSize=18" alt="Diego Valladares — Valladares.Org"></a>
-
-<a href="https://valladares.org"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1200&color=2C9CDB&center=true&vCenter=true&width=680&lines=T%C3%BA%2C+a+tu+negocio.+Nosotros%2C+a+la+tecnolog%C3%ADa.;You+run+your+business.+We+handle+the+tech.;20%2B+apps+on+the+App+Store+and+Google+Play;Sitios+web+y+tiendas+online+con+Webpay+y+PayPal;iPhone+%C2%B7+iPad+%C2%B7+Mac+%C2%B7+Apple+TV+%C2%B7+Android" alt="Typing SVG"></a>
+<a href="https://valladares.org"><img src="./banner.svg" width="100%" alt="Diego Valladares · Valladares.Org — Apps · Web · Pagos / Payments · IA / AI"></a>
 
 [![Web](https://img.shields.io/badge/valladares.org-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://valladares.org)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/56943810568)
@@ -17,9 +15,9 @@
 
 ## 👋 Hola, soy Diego · Hi, I'm Diego
 
-🇨🇱 Ingeniero Civil Informático (**Mejor Alumno Titulado, USACH**) y fundador de **[Valladares.Org SpA](https://valladares.org)**, en Santiago de Chile. Más de **12 años** construyendo tecnología en Latinoamérica: del código a los datos, de los datos a la IA, y de ahí a mis propias apps y videojuegos.
+🇨🇱 Ingeniero Civil Informático y fundador de **[Valladares.Org SpA](https://valladares.org)**, en Santiago de Chile. Más de **12 años** construyendo tecnología en Latinoamérica: del código a los datos, de los datos a la IA, y de ahí a mis propias apps y videojuegos.
 
-🇺🇸 Computer Engineer (**top graduate, USACH**) and founder of **[Valladares.Org SpA](https://valladares.org)**, based in Santiago, Chile. **12+ years** building technology across Latin America: from code to data, from data to AI, and from there to my own apps and games.
+🇺🇸 Computer Engineer and founder of **[Valladares.Org SpA](https://valladares.org)**, based in Santiago, Chile. **12+ years** building technology across Latin America: from code to data, from data to AI, and from there to my own apps and games.
 
 <table>
 <tr>
@@ -176,6 +174,5 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/valladares_org)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61595188453630)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer">
 
 </div>
